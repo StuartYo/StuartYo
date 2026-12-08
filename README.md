@@ -1,27 +1,25 @@
 # Stuart Yu（游驊益）
 
-Information Management student at National Chung Hsing University, Taiwan.
+Part-time systems engineer for the NCHU AI Di+ Tutoring Program, and a third-year Management Information Systems student at National Chung Hsing University, Taiwan.
 
-I build LINE bots, websites and AI agents, mostly with AI coding tools, and lately I've been entering hackathons. Claude Code writes most of my code, but three things stay out of its hands: code handles money and anything irreversible, every AI feature starts with test cases, and unclear cases go to a person.
+The program pairs university students with kids at ten rural schools for weekly online lessons. Its data used to sit in 90 spreadsheets; it now runs on one platform I'm responsible for, from requirements interviews to upkeep. Tutors say one sentence and AI drafts their teaching log, which they edit before saving.
 
-國立中興大學資管系三年級。平常用 AI 寫程式，做過 LINE 機器人和網站，最近開始參加黑客松。
+國立中興大學資管系三年級，興大 AI Di+ 學伴計畫的兼職系統工程師。計畫的資料原本散在 90 份試算表，現在十所偏鄉國中小用的是我負責的平台。
 
-### Projects
+### Work
 
 | Project | What it does | Status |
 | :-- | :-- | :-- |
-| **[SubGuard](https://github.com/StuartYo/subguard)** | Stops subscription chargebacks before they happen. The agent proposes remind, pause, downgrade or refund; code sets every dollar from the original PayPal capture. 22 scenarios × 3 runs, all passed. | PayPal AI Hackathon, submitted Oct 2026 · [demo](https://subguard-plum.vercel.app) · [video](https://youtu.be/3LJXCDCyXkI) |
-| **[Prompt Regression Guard](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/43255630/showcase)** | Code review for AI prompts. Three GitLab Duo agents run a fixed eval on every merge request that edits a prompt, block protected regressions and hand the rest to the prompt owner. | GitLab "Life After Code" hackathon, submitted Oct 2026 · [video](https://youtu.be/3ouxwszE60w) |
-| **DueMate** | LINE bot for student group projects. AI drafts a task split, members claim tasks, and the bot sends the deadline reminders. v2.10, 503 automated tests. | Live at [duemate.stuartyo.com](https://duemate.stuartyo.com) · NCHU programming contest entry |
-| **Tutorly** | Management system for tutoring schools: classes, students, grades, progress reports. | Live at [tutorly.tw](https://tutorly.tw) · team of three |
-| **NCHU tutoring program tools** | Google Apps Script tools that sync records between a university program and its ten partner elementary schools. | In use since Aug 2026 |
-| **The Maker's Camp** | A small AI course for junior-high students, with its own course site. | [themakerscamp.com](https://www.themakerscamp.com) |
+| **AI Di+ Tutoring Program Management Platform** | One platform for program staff, tutors, supervisors, school teachers and pupils, each with their own screens. AI drafts teaching logs; a person confirms. | In use since Sep 2026 · as of Oct 31, 2026: 10 schools, 46 tutors, 126 pupils · private repo |
+| **DueMate** | LINE bot for group projects. AI drafts a task split from the assignment, members claim tasks, and the bot sends deadline reminders. | 2nd place, NCHU Programming Contest 2026 (team of two) · [duemate.stuartyo.com](https://duemate.stuartyo.com) |
+| **[Ledger Room](https://github.com/StuartYo/ledger-room)** | Voucher checker for bookkeeping firms that runs offline on one office computer; anything uncertain goes to a bookkeeper. | Finalist, ASUS UGen AI League (final Dec 19, 2026) |
+| **[SubGuard](https://github.com/StuartYo/subguard)** | Handles subscription disputes before they become chargebacks. Code sets the refund from the original charge; refunds over US$30 need a person. | PayPal AI Hackathon, Oct 2026 · [demo](https://subguard-plum.vercel.app) |
 
-### Tools I've used in these projects
+### Tools
 
-TypeScript · Next.js · Node.js · Python · Supabase (PostgreSQL) · LINE Messaging API · Google Apps Script · Claude API · GitLab Duo Agent Platform · PayPal APIs · Vercel · Cloudflare · three.js
+Firebase (Hosting, Firestore, Auth) · JavaScript · Node.js · Google Apps Script · Python · FastAPI · LINE Messaging API · Claude API
 
 ---
 
-Planned exchange semester at Osaka Institute of Technology, spring 2027.
+Exchange at Osaka Institute of Technology, Apr–Aug 2027 (applied).
 [stuartyo.com](https://stuartyo.com) · [contact@stuartyo.com](mailto:contact@stuartyo.com) · [LinkedIn](https://www.linkedin.com/in/stuartyo)
